@@ -1,0 +1,30 @@
+# MemoryMesh - Project Dependencies
+
+# Data processing
+numpy
+pandas
+
+# AI embeddings and semantic search
+sentence-transformers
+transformers
+torch
+
+# Vector database
+faiss-cpu
+
+# Knowledge graph
+networkx
+
+# Machine learning utilities
+scikit-learn
+
+# User interface
+gradio
+
+# Visualization
+matplotlib
+plotly
+
+# Utilities
+python-dateutil
+tqdm
